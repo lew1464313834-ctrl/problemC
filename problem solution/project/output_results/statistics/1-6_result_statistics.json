@@ -1,0 +1,143 @@
+{
+  "filename": "1-6_result",
+  "best_method": {
+    "method_type": "adaptive",
+    "method": "gaussian",
+    "sensitivity": 0.5
+  },
+  "best_quality_score": 0.756028534674307,
+  "best_metrics": {
+    "fracture_ratio": 0.9679933211900426,
+    "edge_similarity": 0.18676178224769033,
+    "connectivity_score": 1.0,
+    "noise_score": 1.0,
+    "num_regions": 1,
+    "quality_score": 0.756028534674307
+  },
+  "all_methods": [
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.756028534674307,
+      "metrics": {
+        "fracture_ratio": 0.9679933211900426,
+        "edge_similarity": 0.18676178224769033,
+        "connectivity_score": 1.0,
+        "noise_score": 1.0,
+        "num_regions": 1,
+        "quality_score": 0.756028534674307
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.4
+      },
+      "quality_score": 0.49483001172332947,
+      "metrics": {
+        "fracture_ratio": 0.9800364298724954,
+        "edge_similarity": 0.14943337241109808,
+        "connectivity_score": 0.5,
+        "noise_score": 0.5,
+        "num_regions": 2,
+        "quality_score": 0.49483001172332947
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.6
+      },
+      "quality_score": 0.3633436012321479,
+      "metrics": {
+        "fracture_ratio": 0.9459957498482089,
+        "edge_similarity": 0.21114533744049285,
+        "connectivity_score": 0.2,
+        "noise_score": 0.19999999999999996,
+        "num_regions": 5,
+        "quality_score": 0.3633436012321479
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "mean",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.34040216220610053,
+      "metrics": {
+        "fracture_ratio": 0.9357012750455374,
+        "edge_similarity": 0.1902294295758906,
+        "connectivity_score": 0.16666666666666666,
+        "noise_score": 0.16666666666666663,
+        "num_regions": 6,
+        "quality_score": 0.34040216220610053
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "triangle"
+      },
+      "quality_score": 0.2797507909404139,
+      "metrics": {
+        "fracture_ratio": 0.3220552519732848,
+        "edge_similarity": 0.17258954575647642,
+        "connectivity_score": 0.0005431830526887561,
+        "noise_score": 0.13905486148832158,
+        "num_regions": 1841,
+        "quality_score": 0.2797507909404139
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "otsu"
+      },
+      "quality_score": 0.2776669007033733,
+      "metrics": {
+        "fracture_ratio": 0.4667516697024894,
+        "edge_similarity": 0.17424914613542716,
+        "connectivity_score": 0.000980392156862745,
+        "noise_score": 0.12549019607843137,
+        "num_regions": 1020,
+        "quality_score": 0.2776669007033733
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "li"
+      },
+      "quality_score": 0.2764824626653757,
+      "metrics": {
+        "fracture_ratio": 0.5039951426836673,
+        "edge_similarity": 0.17519853390348197,
+        "connectivity_score": 0.0011337868480725624,
+        "noise_score": 0.11791383219954643,
+        "num_regions": 882,
+        "quality_score": 0.2764824626653757
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "yen"
+      },
+      "quality_score": 0.021929787746054856,
+      "metrics": {
+        "fracture_ratio": 0.0029295689131754706,
+        "edge_similarity": 0.019255107575483637,
+        "connectivity_score": 0.014705882352941176,
+        "noise_score": 0.02941176470588236,
+        "num_regions": 68,
+        "quality_score": 0.021929787746054856
+      }
+    }
+  ]
+}

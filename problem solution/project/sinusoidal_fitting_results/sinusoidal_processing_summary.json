@@ -1,0 +1,616 @@
+{
+  "total_images": 10,
+  "successful": 10,
+  "failed": 0,
+  "with_fractures": 10,
+  "without_fractures": 0,
+  "total_fractures_detected": 36,
+  "method_usage": {
+    "spline_2": 2,
+    "spline_1": 4,
+    "linear_1": 3,
+    "pchip_2": 1
+  },
+  "average_r_squared": 0.9205217263848778,
+  "processing_time": 11.639597415924072,
+  "results": [
+    {
+      "filename": "1-9_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "spline",
+        "sampling_interval": 2,
+        "min_r_squared": 0.5
+      },
+      "num_fractures": 5,
+      "average_r_squared": 0.9923113980736762,
+      "quality_score": 0.998944829275813,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 1763.0,
+          "r_squared": 0.9993858763216144,
+          "amplitude_pixels": 280.84311928359097,
+          "frequency_pixels": 0.14529395589466937,
+          "phase": -12.348305886509204,
+          "offset_pixels": 1027.7526303085672,
+          "amplitude_mm": 280.84311928359097,
+          "period_mm": 43.244643374804745,
+          "phase_rad": -12.348305886509204,
+          "offset_mm": 1027.7526303085672
+        },
+        {
+          "fracture_id": 2,
+          "area": 1678.0,
+          "r_squared": 0.9996201628745557,
+          "amplitude_pixels": -283.8471516781758,
+          "frequency_pixels": 0.13904220698134484,
+          "phase": -1.173188729286245,
+          "offset_pixels": 252.34359130795858,
+          "amplitude_mm": -283.8471516781758,
+          "period_mm": 45.18905045877613,
+          "phase_rad": -1.173188729286245,
+          "offset_mm": 252.34359130795858
+        },
+        {
+          "fracture_id": 3,
+          "area": 122.0,
+          "r_squared": 0.998816189500013,
+          "amplitude_pixels": 0.2993007635389114,
+          "frequency_pixels": 0.048103887310733805,
+          "phase": 3.884967470687164,
+          "offset_pixels": 1348.7626667373193,
+          "amplitude_mm": 0.2993007635389114,
+          "period_mm": 130.61699705457212,
+          "phase_rad": 3.884967470687164,
+          "offset_mm": 1348.7626667373193
+        },
+        {
+          "fracture_id": 4,
+          "area": 105.0,
+          "r_squared": 0.9929763074722164,
+          "amplitude_pixels": 2314.0450113063484,
+          "frequency_pixels": 0.0007050031629276574,
+          "phase": 42.263218076034285,
+          "offset_pixels": 2314.5018953706417,
+          "amplitude_mm": 2314.0450113063484,
+          "period_mm": 8912.279600402762,
+          "phase_rad": 42.263218076034285,
+          "offset_mm": 2314.5018953706417
+        },
+        {
+          "fracture_id": 5,
+          "area": 45.0,
+          "r_squared": 0.9707584541999815,
+          "amplitude_pixels": -13.26901715401605,
+          "frequency_pixels": 0.1787952868622092,
+          "phase": -7.349392735378119,
+          "offset_pixels": 552.5674491204426,
+          "amplitude_mm": -13.26901715401605,
+          "period_mm": 35.141783754186996,
+          "phase_rad": -7.349392735378119,
+          "offset_mm": 552.5674491204426
+        }
+      ]
+    },
+    {
+      "filename": "1-6_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "spline",
+        "sampling_interval": 1,
+        "min_r_squared": 0.6
+      },
+      "num_fractures": 1,
+      "average_r_squared": 0.9961718526239949,
+      "quality_score": 0.3320572842079983,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 44.0,
+          "r_squared": 0.9961718526239949,
+          "amplitude_pixels": 12.081146878468216,
+          "frequency_pixels": 0.47099483583812063,
+          "phase": -99.6657144636231,
+          "offset_pixels": 1293.2539635238893,
+          "amplitude_mm": 12.081146878468216,
+          "period_mm": 13.340242459344282,
+          "phase_rad": -99.6657144636231,
+          "offset_mm": 1293.2539635238893
+        }
+      ]
+    },
+    {
+      "filename": "1-2_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "linear",
+        "sampling_interval": 1,
+        "min_r_squared": 0.7
+      },
+      "num_fractures": 4,
+      "average_r_squared": 0.9711982976578986,
+      "quality_score": 0.9715517676147224,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 45.0,
+          "r_squared": 0.9946516420997696,
+          "amplitude_pixels": 9.258018951848168,
+          "frequency_pixels": -0.15470615327000736,
+          "phase": 46.572603868029454,
+          "offset_pixels": 771.2273478294866,
+          "amplitude_mm": 9.258018951848168,
+          "period_mm": -40.61367420993007,
+          "phase_rad": 46.572603868029454,
+          "offset_mm": 771.2273478294866
+        },
+        {
+          "fracture_id": 2,
+          "area": 43.0,
+          "r_squared": 0.9369289188978749,
+          "amplitude_pixels": -5.1358673546816505,
+          "frequency_pixels": 0.16633372174761268,
+          "phase": -1.0404145228008514,
+          "offset_pixels": 590.0716665652617,
+          "amplitude_mm": -5.1358673546816505,
+          "period_mm": 37.7745729558881,
+          "phase_rad": -1.0404145228008514,
+          "offset_mm": 590.0716665652617
+        },
+        {
+          "fracture_id": 3,
+          "area": 43.0,
+          "r_squared": 0.996257945622846,
+          "amplitude_pixels": 14.000655138522692,
+          "frequency_pixels": 0.22108504093638728,
+          "phase": -26.429768378507255,
+          "offset_pixels": 705.040695539561,
+          "amplitude_mm": 14.000655138522692,
+          "period_mm": 28.41976680361402,
+          "phase_rad": -26.429768378507255,
+          "offset_mm": 705.040695539561
+        },
+        {
+          "fracture_id": 4,
+          "area": 42.0,
+          "r_squared": 0.9569546840111035,
+          "amplitude_pixels": 6.296002161407783,
+          "frequency_pixels": 0.34169690769881816,
+          "phase": -8.327206391372227,
+          "offset_pixels": 109.04013670266814,
+          "amplitude_mm": 6.296002161407783,
+          "period_mm": 18.388183110857337,
+          "phase_rad": -8.327206391372227,
+          "offset_mm": 109.04013670266814
+        }
+      ]
+    },
+    {
+      "filename": "1-5_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "pchip",
+        "sampling_interval": 2,
+        "min_r_squared": 0.4
+      },
+      "num_fractures": 1,
+      "average_r_squared": 0.41532883218642114,
+      "quality_score": 0.13844294406214036,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 292014.0,
+          "r_squared": 0.41532883218642114,
+          "amplitude_pixels": -77.77241887262403,
+          "frequency_pixels": 0.04841066766353551,
+          "phase": 0.40207041639226104,
+          "offset_pixels": 675.4122519115211,
+          "amplitude_mm": -77.77241887262403,
+          "period_mm": 129.78927187803043,
+          "phase_rad": 0.40207041639226104,
+          "offset_mm": 675.4122519115211
+        }
+      ]
+    },
+    {
+      "filename": "1-3_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "linear",
+        "sampling_interval": 1,
+        "min_r_squared": 0.7
+      },
+      "num_fractures": 4,
+      "average_r_squared": 0.9665894498922769,
+      "quality_score": 0.9890630975174914,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 1470.0,
+          "r_squared": 0.9962723731903593,
+          "amplitude_pixels": 565354.7194074297,
+          "frequency_pixels": 0.004440944881068865,
+          "phase": 13.096616080838977,
+          "offset_pixels": -563918.7701054998,
+          "amplitude_mm": 565354.7194074297,
+          "period_mm": 1414.8307343250167,
+          "phase_rad": 13.096616080838977,
+          "offset_mm": -563918.7701054998
+        },
+        {
+          "fracture_id": 2,
+          "area": 1446.0,
+          "r_squared": 0.983589812933354,
+          "amplitude_pixels": 543507.1481913006,
+          "frequency_pixels": -0.0045354082161579296,
+          "phase": -1.5323108288891771,
+          "offset_pixels": 543440.8793372494,
+          "amplitude_mm": 543507.1481913006,
+          "period_mm": -1385.3626857214294,
+          "phase_rad": -1.5323108288891771,
+          "offset_mm": 543440.8793372494
+        },
+        {
+          "fracture_id": 3,
+          "area": 44.0,
+          "r_squared": 0.9937525058914055,
+          "amplitude_pixels": -12.068592608927613,
+          "frequency_pixels": 0.4635814809140511,
+          "phase": -34.34888078360177,
+          "offset_pixels": 117.16438685273101,
+          "amplitude_mm": -12.068592608927613,
+          "period_mm": 13.553572706983308,
+          "phase_rad": -34.34888078360177,
+          "offset_mm": 117.16438685273101
+        },
+        {
+          "fracture_id": 4,
+          "area": 30.0,
+          "r_squared": 0.8927431075539889,
+          "amplitude_pixels": -6012.263943335347,
+          "frequency_pixels": 0.0025814803463815768,
+          "phase": 4.395817012834747,
+          "offset_pixels": -4866.164054135264,
+          "amplitude_mm": -6012.263943335347,
+          "period_mm": 2433.946598116323,
+          "phase_rad": 4.395817012834747,
+          "offset_mm": -4866.164054135264
+        }
+      ]
+    },
+    {
+      "filename": "1-10_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "spline",
+        "sampling_interval": 2,
+        "min_r_squared": 0.5
+      },
+      "num_fractures": 7,
+      "average_r_squared": 0.9828402786682504,
+      "quality_score": 0.9963114134761955,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 831.0,
+          "r_squared": 0.9965133173061701,
+          "amplitude_pixels": -136.35374895416592,
+          "frequency_pixels": 0.2649655050298493,
+          "phase": -50.9529617660806,
+          "offset_pixels": 876.1424469143473,
+          "amplitude_mm": -136.35374895416592,
+          "period_mm": 23.71321997733918,
+          "phase_rad": -50.9529617660806,
+          "offset_mm": 876.1424469143473
+        },
+        {
+          "fracture_id": 2,
+          "area": 797.0,
+          "r_squared": 0.9997815763024377,
+          "amplitude_pixels": 159.22710083652748,
+          "frequency_pixels": 0.2028059505836563,
+          "phase": -37.28062817649109,
+          "offset_pixels": 1194.2920932719333,
+          "amplitude_mm": 159.22710083652748,
+          "period_mm": 30.981267014587957,
+          "phase_rad": -37.28062817649109,
+          "offset_mm": 1194.2920932719333
+        },
+        {
+          "fracture_id": 3,
+          "area": 770.0,
+          "r_squared": 0.9984471511075464,
+          "amplitude_pixels": -114.8175027443381,
+          "frequency_pixels": 0.275873628605314,
+          "phase": -2.1140949175652364,
+          "offset_pixels": 319.79960011012577,
+          "amplitude_mm": -114.8175027443381,
+          "period_mm": 22.775592357067204,
+          "phase_rad": -2.1140949175652364,
+          "offset_mm": 319.79960011012577
+        },
+        {
+          "fracture_id": 4,
+          "area": 488.0,
+          "r_squared": 0.9985530659485907,
+          "amplitude_pixels": 93.37169460306069,
+          "frequency_pixels": 0.25884081167512313,
+          "phase": -0.37025867320418593,
+          "offset_pixels": 99.53917294538154,
+          "amplitude_mm": 93.37169460306069,
+          "period_mm": 24.274322377978603,
+          "phase_rad": -0.37025867320418593,
+          "offset_mm": 99.53917294538154
+        },
+        {
+          "fracture_id": 5,
+          "area": 160.0,
+          "r_squared": 0.999936143777739,
+          "amplitude_pixels": -1.5500330208143185,
+          "frequency_pixels": 0.020507313404395097,
+          "phase": 3.005419370272894,
+          "offset_pixels": 1347.4962763556239,
+          "amplitude_mm": -1.5500330208143185,
+          "period_mm": 306.3875400584156,
+          "phase_rad": 3.005419370272894,
+          "offset_mm": 1347.4962763556239
+        },
+        {
+          "fracture_id": 6,
+          "area": 74.0,
+          "r_squared": 0.9626135821648351,
+          "amplitude_pixels": -1091.6900788119074,
+          "frequency_pixels": 0.001212649638080039,
+          "phase": 23.2758797778959,
+          "offset_pixels": -1090.6762675461696,
+          "amplitude_mm": -1091.6900788119074,
+          "period_mm": 5181.36905324741,
+          "phase_rad": 23.2758797778959,
+          "offset_mm": -1090.6762675461696
+        },
+        {
+          "fracture_id": 7,
+          "area": 52.0,
+          "r_squared": 0.9240371140704335,
+          "amplitude_pixels": 0.13953669456042833,
+          "frequency_pixels": 0.2810628430099238,
+          "phase": -53.57833114661482,
+          "offset_pixels": 0.5314041713070136,
+          "amplitude_mm": 0.13953669456042833,
+          "period_mm": 22.35509055516719,
+          "phase_rad": -53.57833114661482,
+          "offset_mm": 0.5314041713070136
+        }
+      ]
+    },
+    {
+      "filename": "1-4_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "spline",
+        "sampling_interval": 1,
+        "min_r_squared": 0.6
+      },
+      "num_fractures": 5,
+      "average_r_squared": 0.9198210096506608,
+      "quality_score": 0.9267061401491234,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 96.0,
+          "r_squared": 0.9690835852667018,
+          "amplitude_pixels": -19.562155985760242,
+          "frequency_pixels": 0.49705237296854493,
+          "phase": -84.157632772548,
+          "offset_pixels": 426.9471507519771,
+          "amplitude_mm": -19.562155985760242,
+          "period_mm": 12.640891883594742,
+          "phase_rad": -84.157632772548,
+          "offset_mm": 426.9471507519771
+        },
+        {
+          "fracture_id": 2,
+          "area": 46.0,
+          "r_squared": 0.7558014903697352,
+          "amplitude_pixels": -3.2465511127192257,
+          "frequency_pixels": 1.169492996835193,
+          "phase": -227.80210781682305,
+          "offset_pixels": 349.2323483144672,
+          "amplitude_mm": -3.2465511127192257,
+          "period_mm": 5.372571981348105,
+          "phase_rad": -227.80210781682305,
+          "offset_mm": 349.2323483144672
+        },
+        {
+          "fracture_id": 3,
+          "area": 42.0,
+          "r_squared": 0.9678456814670978,
+          "amplitude_pixels": -5.77752441900973,
+          "frequency_pixels": 1.0241689476247526,
+          "phase": -204.40960803247407,
+          "offset_pixels": 559.8711099894925,
+          "amplitude_mm": -5.77752441900973,
+          "period_mm": 6.134910965374919,
+          "phase_rad": -204.40960803247407,
+          "offset_mm": 559.8711099894925
+        },
+        {
+          "fracture_id": 4,
+          "area": 39.0,
+          "r_squared": 0.9954896268995342,
+          "amplitude_pixels": 8.473582982217428,
+          "frequency_pixels": 0.4798852963234951,
+          "phase": -1.5469223057296448,
+          "offset_pixels": 40.07842504603481,
+          "amplitude_mm": 8.473582982217428,
+          "period_mm": 13.09309819516544,
+          "phase_rad": -1.5469223057296448,
+          "offset_mm": 40.07842504603481
+        },
+        {
+          "fracture_id": 5,
+          "area": 39.0,
+          "r_squared": 0.9108846642502354,
+          "amplitude_pixels": -19776.406314373988,
+          "frequency_pixels": 0.009709550017034557,
+          "phase": 4.263007738021798,
+          "offset_pixels": -18839.8773256038,
+          "amplitude_mm": -19776.406314373988,
+          "period_mm": 647.1139544218101,
+          "phase_rad": 4.263007738021798,
+          "offset_mm": -18839.8773256038
+        }
+      ]
+    },
+    {
+      "filename": "1-7_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "spline",
+        "sampling_interval": 1,
+        "min_r_squared": 0.6
+      },
+      "num_fractures": 3,
+      "average_r_squared": 0.9705552529808644,
+      "quality_score": 0.9701718166531234,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 84.0,
+          "r_squared": 0.9519012353865057,
+          "amplitude_pixels": 12.989509037300127,
+          "frequency_pixels": 0.36329219448287847,
+          "phase": -59.55636741760283,
+          "offset_pixels": 232.34265014331714,
+          "amplitude_mm": 12.989509037300127,
+          "period_mm": 17.2951288318299,
+          "phase_rad": -59.55636741760283,
+          "offset_mm": 232.34265014331714
+        },
+        {
+          "fracture_id": 2,
+          "area": 84.0,
+          "r_squared": 0.9702675159848216,
+          "amplitude_pixels": 3.857727479479253,
+          "frequency_pixels": 0.723934966085642,
+          "phase": -131.5459720819061,
+          "offset_pixels": 1243.5760650783245,
+          "amplitude_mm": 3.857727479479253,
+          "period_mm": 8.679212362338472,
+          "phase_rad": -131.5459720819061,
+          "offset_mm": 1243.5760650783245
+        },
+        {
+          "fracture_id": 3,
+          "area": 79.0,
+          "r_squared": 0.9894970075712658,
+          "amplitude_pixels": -14.384578786425827,
+          "frequency_pixels": 0.2943236447084651,
+          "phase": -45.23958952463554,
+          "offset_pixels": 1167.6445786756874,
+          "amplitude_mm": -14.384578786425827,
+          "period_mm": 21.34787816114209,
+          "phase_rad": -45.23958952463554,
+          "offset_mm": 1167.6445786756874
+        }
+      ]
+    },
+    {
+      "filename": "1-8_result_best_binary.jpg",
+      "best_method": {
+        "interpolation_method": "spline",
+        "sampling_interval": 1,
+        "min_r_squared": 0.6
+      },
+      "num_fractures": 2,
+      "average_r_squared": 0.9990086271413308,
+      "quality_score": 0.6656523221230963,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 428.0,
+          "r_squared": 0.9980260936749391,
+          "amplitude_pixels": 272.23618478442694,
+          "frequency_pixels": 0.29018826735447456,
+          "phase": 0.3191150680711627,
+          "offset_pixels": 671.3804928279053,
+          "amplitude_mm": 272.23618478442694,
+          "period_mm": 21.652099736701167,
+          "phase_rad": 0.3191150680711627,
+          "offset_mm": 671.3804928279053
+        },
+        {
+          "fracture_id": 2,
+          "area": 128.0,
+          "r_squared": 0.9999911606077224,
+          "amplitude_pixels": 2.393369535113057,
+          "frequency_pixels": 0.010803053701005363,
+          "phase": 18.572936478395484,
+          "offset_pixels": 1346.648392492386,
+          "amplitude_mm": 2.393369535113057,
+          "period_mm": 581.6119664937753,
+          "phase_rad": 18.572936478395484,
+          "offset_mm": 1346.648392492386
+        }
+      ]
+    },
+    {
+      "filename": "1-1_result_best_binary.png",
+      "best_method": {
+        "interpolation_method": "linear",
+        "sampling_interval": 1,
+        "min_r_squared": 0.7
+      },
+      "num_fractures": 4,
+      "average_r_squared": 0.9913922649734039,
+      "quality_score": 0.9902585578309491,
+      "fracture_details": [
+        {
+          "fracture_id": 1,
+          "area": 66.0,
+          "r_squared": 0.9844031063270771,
+          "amplitude_pixels": 8.858408297944276,
+          "frequency_pixels": 0.23149526218848876,
+          "phase": -21.681925417204464,
+          "offset_pixels": 519.4650438346442,
+          "amplitude_mm": 8.858408297944276,
+          "period_mm": 27.14174470691185,
+          "phase_rad": -21.681925417204464,
+          "offset_mm": 519.4650438346442
+        },
+        {
+          "fracture_id": 2,
+          "area": 42.0,
+          "r_squared": 0.9937167182665012,
+          "amplitude_pixels": -22.0005594564841,
+          "frequency_pixels": 0.1404205020485274,
+          "phase": -8.029516102662223,
+          "offset_pixels": 550.0886736106015,
+          "amplitude_mm": -22.0005594564841,
+          "period_mm": 44.7454980969104,
+          "phase_rad": -8.029516102662223,
+          "offset_mm": 550.0886736106015
+        },
+        {
+          "fracture_id": 3,
+          "area": 36.0,
+          "r_squared": 0.9930210544637634,
+          "amplitude_pixels": 6.292943280918213,
+          "frequency_pixels": 0.4127612132613896,
+          "phase": -73.11993254608286,
+          "offset_pixels": 462.8783256898942,
+          "amplitude_mm": 6.292943280918213,
+          "period_mm": 15.222324931002248,
+          "phase_rad": -73.11993254608286,
+          "offset_mm": 462.8783256898942
+        },
+        {
+          "fracture_id": 4,
+          "area": 34.0,
+          "r_squared": 0.9944281808362742,
+          "amplitude_pixels": 12.94759310749972,
+          "frequency_pixels": 0.15549706231101637,
+          "phase": -4.218761854961552,
+          "offset_pixels": 440.0753419339307,
+          "amplitude_mm": 12.94759310749972,
+          "period_mm": 40.40709974708279,
+          "phase_rad": -4.218761854961552,
+          "offset_mm": 440.0753419339307
+        }
+      ]
+    }
+  ]
+}

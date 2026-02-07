@@ -1,0 +1,143 @@
+{
+  "filename": "1-9_result",
+  "best_method": {
+    "method_type": "adaptive",
+    "method": "mean",
+    "sensitivity": 0.5
+  },
+  "best_quality_score": 0.4057101727447217,
+  "best_metrics": {
+    "fracture_ratio": 0.9608044930176077,
+    "edge_similarity": 0.18570057581573896,
+    "connectivity_score": 0.16666666666666666,
+    "noise_score": 0.5,
+    "num_regions": 6,
+    "quality_score": 0.4057101727447217
+  },
+  "all_methods": [
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "mean",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.4057101727447217,
+      "metrics": {
+        "fracture_ratio": 0.9608044930176077,
+        "edge_similarity": 0.18570057581573896,
+        "connectivity_score": 0.16666666666666666,
+        "noise_score": 0.5,
+        "num_regions": 6,
+        "quality_score": 0.4057101727447217
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.6
+      },
+      "quality_score": 0.3855246081661176,
+      "metrics": {
+        "fracture_ratio": 0.9731876138433515,
+        "edge_similarity": 0.18984393198229677,
+        "connectivity_score": 0.14285714285714285,
+        "noise_score": 0.4285714285714286,
+        "num_regions": 7,
+        "quality_score": 0.3855246081661176
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.4
+      },
+      "quality_score": 0.3726507519226687,
+      "metrics": {
+        "fracture_ratio": 0.9862780813600486,
+        "edge_similarity": 0.14693107783746714,
+        "connectivity_score": 0.14285714285714285,
+        "noise_score": 0.4285714285714286,
+        "num_regions": 7,
+        "quality_score": 0.3726507519226687
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.35147674850204147,
+      "metrics": {
+        "fracture_ratio": 0.9815695203400121,
+        "edge_similarity": 0.17158916167347155,
+        "connectivity_score": 0.1111111111111111,
+        "noise_score": 0.33333333333333337,
+        "num_regions": 9,
+        "quality_score": 0.35147674850204147
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "triangle"
+      },
+      "quality_score": 0.2535907540966987,
+      "metrics": {
+        "fracture_ratio": 0.3304007285974499,
+        "edge_similarity": 0.10443493374698637,
+        "connectivity_score": 0.0006849315068493151,
+        "noise_score": 0.11027397260273974,
+        "num_regions": 1460,
+        "quality_score": 0.2535907540966987
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "li"
+      },
+      "quality_score": 0.14678752448922217,
+      "metrics": {
+        "fracture_ratio": 0.036408621736490586,
+        "edge_similarity": 0.053585147247119075,
+        "connectivity_score": 0.05263157894736842,
+        "noise_score": 0.21052631578947367,
+        "num_regions": 19,
+        "quality_score": 0.14678752448922217
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "otsu"
+      },
+      "quality_score": 0.12487260251080304,
+      "metrics": {
+        "fracture_ratio": 0.03705828779599271,
+        "edge_similarity": 0.05807564528494761,
+        "connectivity_score": 0.030303030303030304,
+        "noise_score": 0.12121212121212122,
+        "num_regions": 33,
+        "quality_score": 0.12487260251080304
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "yen"
+      },
+      "quality_score": 0.09331534403393382,
+      "metrics": {
+        "fracture_ratio": 0.01831511839708561,
+        "edge_similarity": 0.04792471644023433,
+        "connectivity_score": 0.038461538461538464,
+        "noise_score": 0.15384615384615385,
+        "num_regions": 26,
+        "quality_score": 0.09331534403393382
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "filename": "1-9_result_best_binary",
+  "best_method": {
+    "interpolation_method": "spline",
+    "sampling_interval": 2,
+    "min_r_squared": 0.5
+  },
+  "quality_score": 0.998944829275813,
+  "num_fractures": 5,
+  "weighted_r_squared": 0.998944829275813,
+  "fracture_details": [
+    {
+      "fracture_id": 1,
+      "area": 1763.0,
+      "r_squared": 0.9993858763216144,
+      "parameters": {
+        "amplitude": 280.84311928359097,
+        "frequency": 0.14529395589466937,
+        "phase": -12.348305886509204,
+        "offset": 1027.7526303085672
+      },
+      "function_expression": "y = 280.84sin(0.1453x + -12.35) + 1027.75",
+      "interpolation_method": "spline",
+      "num_original_points": 16,
+      "num_sampled_points": 8
+    },
+    {
+      "fracture_id": 2,
+      "area": 1678.0,
+      "r_squared": 0.9996201628745557,
+      "parameters": {
+        "amplitude": -283.8471516781758,
+        "frequency": 0.13904220698134484,
+        "phase": -1.173188729286245,
+        "offset": 252.34359130795858
+      },
+      "function_expression": "y = -283.85sin(0.1390x + -1.17) + 252.34",
+      "interpolation_method": "spline",
+      "num_original_points": 17,
+      "num_sampled_points": 9
+    },
+    {
+      "fracture_id": 3,
+      "area": 122.0,
+      "r_squared": 0.998816189500013,
+      "parameters": {
+        "amplitude": 0.2993007635389114,
+        "frequency": 0.048103887310733805,
+        "phase": 3.884967470687164,
+        "offset": 1348.7626667373193
+      },
+      "function_expression": "y = 0.30sin(0.0481x + 3.88) + 1348.76",
+      "interpolation_method": "spline",
+      "num_original_points": 89,
+      "num_sampled_points": 45
+    },
+    {
+      "fracture_id": 4,
+      "area": 105.0,
+      "r_squared": 0.9929763074722164,
+      "parameters": {
+        "amplitude": 2314.0450113063484,
+        "frequency": 0.0007050031629276574,
+        "phase": 42.263218076034285,
+        "offset": 2314.5018953706417
+      },
+      "function_expression": "y = 2314.05sin(0.0007x + 42.26) + 2314.50",
+      "interpolation_method": "spline",
+      "num_original_points": 47,
+      "num_sampled_points": 24
+    },
+    {
+      "fracture_id": 5,
+      "area": 45.0,
+      "r_squared": 0.9707584541999815,
+      "parameters": {
+        "amplitude": -13.26901715401605,
+        "frequency": 0.1787952868622092,
+        "phase": -7.349392735378119,
+        "offset": 552.5674491204426
+      },
+      "function_expression": "y = -13.27sin(0.1788x + -7.35) + 552.57",
+      "interpolation_method": "spline",
+      "num_original_points": 11,
+      "num_sampled_points": 6
+    }
+  ],
+  "all_methods": [
+    {
+      "method_config": {
+        "interpolation_method": "spline",
+        "sampling_interval": 2,
+        "min_r_squared": 0.5
+      },
+      "quality_score": 0.998944829275813,
+      "num_fractures": 5,
+      "weighted_r_squared": 0.998944829275813
+    },
+    {
+      "method_config": {
+        "interpolation_method": "spline",
+        "sampling_interval": 1,
+        "min_r_squared": 0.6
+      },
+      "quality_score": 0.9936851864509304,
+      "num_fractures": 7,
+      "weighted_r_squared": 0.9936851864509304
+    },
+    {
+      "method_config": {
+        "interpolation_method": "linear",
+        "sampling_interval": 2,
+        "min_r_squared": 0.6
+      },
+      "quality_score": 0.989533189678662,
+      "num_fractures": 5,
+      "weighted_r_squared": 0.989533189678662
+    },
+    {
+      "method_config": {
+        "interpolation_method": "pchip",
+        "sampling_interval": 2,
+        "min_r_squared": 0.4
+      },
+      "quality_score": 0.9890432660873754,
+      "num_fractures": 5,
+      "weighted_r_squared": 0.9890432660873754
+    },
+    {
+      "method_config": {
+        "interpolation_method": "cubic",
+        "sampling_interval": 2,
+        "min_r_squared": 0.5
+      },
+      "quality_score": 0.9886654069915708,
+      "num_fractures": 5,
+      "weighted_r_squared": 0.9886654069915708
+    },
+    {
+      "method_config": {
+        "interpolation_method": "linear",
+        "sampling_interval": 1,
+        "min_r_squared": 0.7
+      },
+      "quality_score": 0.9850387330551822,
+      "num_fractures": 7,
+      "weighted_r_squared": 0.9850387330551822
+    },
+    {
+      "method_config": {
+        "interpolation_method": "pchip",
+        "sampling_interval": 1,
+        "min_r_squared": 0.5
+      },
+      "quality_score": 0.9839958650438613,
+      "num_fractures": 7,
+      "weighted_r_squared": 0.9839958650438613
+    },
+    {
+      "method_config": {
+        "interpolation_method": "cubic",
+        "sampling_interval": 1,
+        "min_r_squared": 0.6
+      },
+      "quality_score": 0.9824830673954247,
+      "num_fractures": 7,
+      "weighted_r_squared": 0.9824830673954247
+    }
+  ]
+}

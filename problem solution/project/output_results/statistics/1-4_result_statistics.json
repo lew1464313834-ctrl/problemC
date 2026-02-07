@@ -1,0 +1,143 @@
+{
+  "filename": "1-4_result",
+  "best_method": {
+    "method_type": "adaptive",
+    "method": "gaussian",
+    "sensitivity": 0.6
+  },
+  "best_quality_score": 0.5147609165006946,
+  "best_metrics": {
+    "fracture_ratio": 0.9348391013964784,
+    "edge_similarity": 0.2158697216689819,
+    "connectivity_score": 0.5,
+    "noise_score": 0.5,
+    "num_regions": 2,
+    "quality_score": 0.5147609165006946
+  },
+  "all_methods": [
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.6
+      },
+      "quality_score": 0.5147609165006946,
+      "metrics": {
+        "fracture_ratio": 0.9348391013964784,
+        "edge_similarity": 0.2158697216689819,
+        "connectivity_score": 0.5,
+        "noise_score": 0.5,
+        "num_regions": 2,
+        "quality_score": 0.5147609165006946
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.5053726877040261,
+      "metrics": {
+        "fracture_ratio": 0.9619975713418336,
+        "edge_similarity": 0.18457562568008706,
+        "connectivity_score": 0.5,
+        "noise_score": 0.5,
+        "num_regions": 2,
+        "quality_score": 0.5053726877040261
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.4
+      },
+      "quality_score": 0.40891116860715826,
+      "metrics": {
+        "fracture_ratio": 0.9774802671523983,
+        "edge_similarity": 0.1408150064683053,
+        "connectivity_score": 0.3333333333333333,
+        "noise_score": 0.33333333333333337,
+        "num_regions": 3,
+        "quality_score": 0.40891116860715826
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "otsu"
+      },
+      "quality_score": 0.2907344103692466,
+      "metrics": {
+        "fracture_ratio": 0.45451123254401943,
+        "edge_similarity": 0.2063841754945158,
+        "connectivity_score": 0.0008257638315441783,
+        "noise_score": 0.1428571428571429,
+        "num_regions": 1211,
+        "quality_score": 0.2907344103692466
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "li"
+      },
+      "quality_score": 0.2907344103692466,
+      "metrics": {
+        "fracture_ratio": 0.45451123254401943,
+        "edge_similarity": 0.2063841754945158,
+        "connectivity_score": 0.0008257638315441783,
+        "noise_score": 0.1428571428571429,
+        "num_regions": 1211,
+        "quality_score": 0.2907344103692466
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "triangle"
+      },
+      "quality_score": 0.2874836555957375,
+      "metrics": {
+        "fracture_ratio": 0.4860807528840316,
+        "edge_similarity": 0.20629661284846215,
+        "connectivity_score": 0.0009514747859181732,
+        "noise_score": 0.12654614652711704,
+        "num_regions": 1051,
+        "quality_score": 0.2874836555957375
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "mean",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.28741305441535836,
+      "metrics": {
+        "fracture_ratio": 0.9202732240437158,
+        "edge_similarity": 0.1933376323649199,
+        "connectivity_score": 0.058823529411764705,
+        "noise_score": 0.05882352941176472,
+        "num_regions": 17,
+        "quality_score": 0.28741305441535836
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "yen"
+      },
+      "quality_score": 0.04983234118750288,
+      "metrics": {
+        "fracture_ratio": 0.011505768063145112,
+        "edge_similarity": 0.05606935020404221,
+        "connectivity_score": 0.0030303030303030303,
+        "noise_score": 0.045454545454545414,
+        "num_regions": 330,
+        "quality_score": 0.04983234118750288
+      }
+    }
+  ]
+}

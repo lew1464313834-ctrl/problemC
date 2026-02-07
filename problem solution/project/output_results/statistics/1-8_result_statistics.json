@@ -1,0 +1,143 @@
+{
+  "filename": "1-8_result",
+  "best_method": {
+    "method_type": "adaptive",
+    "method": "gaussian",
+    "sensitivity": 0.5
+  },
+  "best_quality_score": 0.4876206752596149,
+  "best_metrics": {
+    "fracture_ratio": 0.9796812386156648,
+    "edge_similarity": 0.20873558419871627,
+    "connectivity_score": 0.25,
+    "noise_score": 0.75,
+    "num_regions": 4,
+    "quality_score": 0.4876206752596149
+  },
+  "all_methods": [
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.4876206752596149,
+      "metrics": {
+        "fracture_ratio": 0.9796812386156648,
+        "edge_similarity": 0.20873558419871627,
+        "connectivity_score": 0.25,
+        "noise_score": 0.75,
+        "num_regions": 4,
+        "quality_score": 0.4876206752596149
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.4
+      },
+      "quality_score": 0.47852160598843146,
+      "metrics": {
+        "fracture_ratio": 0.9855494839101396,
+        "edge_similarity": 0.17840535329477147,
+        "connectivity_score": 0.25,
+        "noise_score": 0.75,
+        "num_regions": 4,
+        "quality_score": 0.47852160598843146
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.6
+      },
+      "quality_score": 0.4468936056601255,
+      "metrics": {
+        "fracture_ratio": 0.9695294474802671,
+        "edge_similarity": 0.2229786855337516,
+        "connectivity_score": 0.2,
+        "noise_score": 0.6,
+        "num_regions": 5,
+        "quality_score": 0.4468936056601255
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "mean",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.39005855917200055,
+      "metrics": {
+        "fracture_ratio": 0.9600850030358227,
+        "edge_similarity": 0.2049571020019066,
+        "connectivity_score": 0.14285714285714285,
+        "noise_score": 0.4285714285714286,
+        "num_regions": 7,
+        "quality_score": 0.39005855917200055
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "triangle"
+      },
+      "quality_score": 0.2560143910095792,
+      "metrics": {
+        "fracture_ratio": 0.48179417122040075,
+        "edge_similarity": 0.09704837212280308,
+        "connectivity_score": 0.0012062726176115801,
+        "noise_score": 0.13268998793727382,
+        "num_regions": 829,
+        "quality_score": 0.2560143910095792
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "li"
+      },
+      "quality_score": 0.18749444648778665,
+      "metrics": {
+        "fracture_ratio": 0.024793564055859137,
+        "edge_similarity": 0.05228365384615385,
+        "connectivity_score": 0.1111111111111111,
+        "noise_score": 0.4444444444444444,
+        "num_regions": 9,
+        "quality_score": 0.18749444648778665
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "yen"
+      },
+      "quality_score": 0.14581907978721448,
+      "metrics": {
+        "fracture_ratio": 0.042185792349726775,
+        "edge_similarity": 0.16117418997507615,
+        "connectivity_score": 0.002380952380952381,
+        "noise_score": 0.06190476190476191,
+        "num_regions": 420,
+        "quality_score": 0.14581907978721448
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "otsu"
+      },
+      "quality_score": 0.09483849784583907,
+      "metrics": {
+        "fracture_ratio": 0.025604128718882818,
+        "edge_similarity": 0.06016281686412072,
+        "connectivity_score": 0.023255813953488372,
+        "noise_score": 0.09302325581395354,
+        "num_regions": 43,
+        "quality_score": 0.09483849784583907
+      }
+    }
+  ]
+}

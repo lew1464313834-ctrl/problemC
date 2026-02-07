@@ -1,0 +1,143 @@
+{
+  "filename": "1-10_result",
+  "best_method": {
+    "method_type": "adaptive",
+    "method": "mean",
+    "sensitivity": 0.5
+  },
+  "best_quality_score": 0.48209583302162046,
+  "best_metrics": {
+    "fracture_ratio": 0.9734092289010322,
+    "edge_similarity": 0.19031944340540136,
+    "connectivity_score": 0.25,
+    "noise_score": 0.75,
+    "num_regions": 4,
+    "quality_score": 0.48209583302162046
+  },
+  "all_methods": [
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "mean",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.48209583302162046,
+      "metrics": {
+        "fracture_ratio": 0.9734092289010322,
+        "edge_similarity": 0.19031944340540136,
+        "connectivity_score": 0.25,
+        "noise_score": 0.75,
+        "num_regions": 4,
+        "quality_score": 0.48209583302162046
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.4
+      },
+      "quality_score": 0.39751571091908877,
+      "metrics": {
+        "fracture_ratio": 0.9891226472374013,
+        "edge_similarity": 0.15838570306362923,
+        "connectivity_score": 0.16666666666666666,
+        "noise_score": 0.5,
+        "num_regions": 6,
+        "quality_score": 0.39751571091908877
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.6
+      },
+      "quality_score": 0.3868276389951987,
+      "metrics": {
+        "fracture_ratio": 0.9817304189435337,
+        "edge_similarity": 0.19418736807923365,
+        "connectivity_score": 0.14285714285714285,
+        "noise_score": 0.4285714285714286,
+        "num_regions": 7,
+        "quality_score": 0.3868276389951987
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "adaptive",
+        "method": "gaussian",
+        "sensitivity": 0.5
+      },
+      "quality_score": 0.35449256625727216,
+      "metrics": {
+        "fracture_ratio": 0.9863843351548269,
+        "edge_similarity": 0.18164188752424046,
+        "connectivity_score": 0.1111111111111111,
+        "noise_score": 0.33333333333333337,
+        "num_regions": 9,
+        "quality_score": 0.35449256625727216
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "triangle"
+      },
+      "quality_score": 0.243983668092009,
+      "metrics": {
+        "fracture_ratio": 0.47044323011536127,
+        "edge_similarity": 0.060781164303063545,
+        "connectivity_score": 0.0013623978201634877,
+        "noise_score": 0.1267029972752044,
+        "num_regions": 734,
+        "quality_score": 0.243983668092009
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "li"
+      },
+      "quality_score": 0.1930436250183855,
+      "metrics": {
+        "fracture_ratio": 0.040534304796599877,
+        "edge_similarity": 0.09119876936600374,
+        "connectivity_score": 0.07692307692307693,
+        "noise_score": 0.3076923076923077,
+        "num_regions": 13,
+        "quality_score": 0.1930436250183855
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "otsu"
+      },
+      "quality_score": 0.17932879264707677,
+      "metrics": {
+        "fracture_ratio": 0.04111111111111111,
+        "edge_similarity": 0.0945219014161818,
+        "connectivity_score": 0.0625,
+        "noise_score": 0.25,
+        "num_regions": 16,
+        "quality_score": 0.17932879264707677
+      }
+    },
+    {
+      "method_config": {
+        "method_type": "global",
+        "method": "yen"
+      },
+      "quality_score": 0.09610408767261372,
+      "metrics": {
+        "fracture_ratio": 0.019198542805100183,
+        "edge_similarity": 0.08124556243026676,
+        "connectivity_score": 0.030303030303030304,
+        "noise_score": 0.12121212121212122,
+        "num_regions": 33,
+        "quality_score": 0.09610408767261372
+      }
+    }
+  ]
+}
